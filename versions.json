@@ -4,15 +4,7 @@
     "label": "Main",
     "branch": "master",
     "path": "./",
-    "sha": "1349448",
-    "date": "2026-11-28T09:55:16.505Z"
-  },
-  {
-    "id": "dev-0-3-1",
-    "label": "dev/0.3.1",
-    "branch": "dev/0.3.1",
-    "path": "branches/dev-0-3-1/",
-    "sha": "a6c328e",
-    "date": "2026-11-26T01:44:02.883Z"
+    "sha": "e73e6cd",
+    "date": "2026-11-28T14:54:15.147Z"
   }
 ]

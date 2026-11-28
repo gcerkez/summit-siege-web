@@ -74,10 +74,16 @@
     shadow.querySelector('.lbl').textContent = cur === 'main' ? 'MAIN' : 'BRANCH: ' + (curEntry ? curEntry.label : cur);
     if (cur !== 'main') tab.classList.add('branch');
 
+    var devParam = '';
+    try {
+      var dVal = new URLSearchParams(location.search).get('dev');
+      if (dVal) devParam = '?dev=' + encodeURIComponent(dVal);
+    } catch (_) {}
+
     versions.forEach(function (v) {
       var a = document.createElement('a');
       a.className = 'v' + (v.id === cur ? ' cur' : '');
-      a.href = new URL(v.path, root).href;
+      a.href = new URL(v.path, root).href + devParam;
       var b = document.createElement('b');
       b.textContent = v.id === 'main' ? 'Main (normal)' : v.label;
       var s = document.createElement('span');
