@@ -4,10 +4,10 @@ Official public browser demo of **Summit Siege** (tactical 3D elevation-driven t
 
 ## Play Online Now
 
-- **Live Build (`main` / `v0.3.5-dev.1`, Developer Tools Enabled):** https://gcerkez.github.io/summit-siege-web/
+- **Live Build (`main` / `v0.3.5-dev.2`, Developer Tools Enabled):** https://gcerkez.github.io/summit-siege-web/
 - **Direct Dev Tools URL Toggle (`?dev=1`):** https://gcerkez.github.io/summit-siege-web/?dev=1
 
-> **Latest Highlights (`v0.3.5-dev.1`)**: 81 grounded walk & attack sprite stills (no more bounce-walk), pack-specific aircraft drones (Sky-Blade jet & Tengu glider), new **Primordial Jungle** biome & **Worlds 13–14** (**14 Worlds / 42 Stages**), **11 Floating Realm Overseers** (including 4 male commanders), elevated tower placement preview hovering above the target tile, paused Stage 1 interactive tutorial, paced `F` Forces Auto-Send, and universal tappable `ⓘ` InfoTips across every menu and Codex tab.
+> **Latest Highlights (`v0.3.5-dev.2`)**: 360°-aligned flying aircraft drones (Sky-Blade jet & Tengu glider), fixed cross-map/empty-target stampede & Apex Lance beams, directional spectral Velociraptor/Triceratops silhouettes, 81 grounded walk & attack sprite stills, new **Primordial Jungle** biome & **Worlds 13–14** (**14 Worlds / 42 Stages**), **11 Floating Realm Overseers**, elevated tower placement preview, and universal tappable `ⓘ` InfoTips across every menu and Codex tab.
 
 ## Developer Tools & Branch Previews
 
