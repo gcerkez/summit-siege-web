@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{i as e,t}from"./vendor-react-3TXWmzc3.js";e();var n=t();function r({n:e,animated:t=!1}){return(0,n.jsx)(`span`,{className:t?`stars slam-stars`:`stars`,"aria-label":`${e} of 3 stars`,children:[1,2,3].map(r=>(0,n.jsx)(`span`,{className:r<=e?t?`star on slam slam-${r}`:`star on`:`star`,children:`★`},r))})}export{r as t};
