@@ -1,0 +1,1 @@
+function e(e,t,n,r,i){let a=Math.max(Math.abs(r-t),Math.abs(i-n)),o=[];for(let s=0;s<=a;s++)o.push({kind:e,x:Math.round(t+(r-t)*s/(a||1)),y:Math.round(n+(i-n)*s/(a||1))});return o}function t(e,t,n,r){return r.map(([r,i])=>({kind:e,x:t+r,y:n+i}))}var n=[[0,0],[1,0],[0,1],[-1,0],[0,-1]],r=[[0,0],[1,1]];export{e as i,r as n,t as r,n as t};
