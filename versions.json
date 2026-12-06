@@ -6,13 +6,5 @@
     "path": "./",
     "sha": "6b71309",
     "date": "2026-12-06T05:22:51.427Z"
-  },
-  {
-    "id": "feat-campaign-puzzle-warlord-refactor",
-    "label": "feat/campaign-puzzle-warlord-refactor",
-    "branch": "feat/campaign-puzzle-warlord-refactor",
-    "path": "branches/feat-campaign-puzzle-warlord-refactor/",
-    "sha": "b7249e6",
-    "date": "2026-12-06T04:26:11.263Z"
   }
 ]
