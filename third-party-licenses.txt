@@ -1,6 +1,23 @@
 Third-Party Licenses
 ====================
 
+Ambient instrument recordings
+-----------------------------
+Summit Siege uses ten edited recordings from Versilian Studios in its local
+ambient-bank.mp3 instrument bank. The source recordings are dedicated to
+the public domain under Creative Commons Zero (CC0 1.0 Universal).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Versilian Community Sample Library (VCSL)
+Piano, harp, marimba and bass recorder
+https://versilian-studios.com/vcsl/
+
+Versilian Studio Chamber Orchestra 2 Community Edition (VSCO 2 CE)
+Flute, French horn, cello section and violin section
+https://versilian-studios.com/vsco-community/
+
+Software
+--------
 Summit Siege incorporates the open-source software listed below. Each
 component remains under its own license; the copyright notice and the
 full license text for each component are reproduced here.
