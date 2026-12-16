@@ -2,7 +2,7 @@
   "name": "Summit Siege",
   "short_name": "Summit Siege",
   "description": "Hold the high ground! An isometric elevation-driven tower defense game where you merge towers, command unit bays, and lead your Realm Overseer Avatar.",
-  "id": "com.combocrush.summitsiege",
+  "id": "com.summitsiege.game",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
