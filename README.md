@@ -22,4 +22,4 @@ npm run deploy:demo -- --dev
 
 ## Native Releases
 
-- Signed Android Dev-Debug APK, Release APK/AAB, and iOS Xcode builds live in the private source repo releases (`gcerkez/SummitSeige`).
+- Signed Android Dev-Debug APK, Release APK/AAB, and iOS Xcode builds live in the private source repo releases (`gcerkez/SummitSiege`).
